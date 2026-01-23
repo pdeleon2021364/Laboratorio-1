@@ -1,0 +1,276 @@
+/* Fondo base + pattern animado cyber-graffiti */
+body {
+    font-family: 'Montserrat', 'Rubik', 'Segoe UI', sans-serif;
+    font-weight: 700;
+    line-height: 1.6;
+    color: #e8e8ff;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    
+    /* Fondo oscuro */
+    background: linear-gradient(135deg, #0f0f1a 0%, #1a0d2b 100%);
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background: 
+        linear-gradient(135deg, #0000 18.75%, #3b82f6 0 31.25%, #0000 0),
+        linear-gradient(45deg, #0000 18.75%, #3b82f6 0 31.25%, #0000 0),
+        linear-gradient(135deg, #0000 18.75%, #3b82f6 0 31.25%, #0000 0),
+        linear-gradient(45deg, #0000 18.75%, #3b82f6 0 31.25%, #0000 0);
+    background-size: 60px 60px;
+    background-position: 0 0, 0 0, 30px 30px, 30px 30px;
+    animation: slide 12s linear infinite;
+    opacity: 0.18;
+}
+
+@keyframes slide {
+    to {
+        background-position: 60px 0, 60px 0, 90px 30px, 90px 30px;
+    }
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: 
+        radial-gradient(circle at 15% 20%, rgba(255,80,0,0.05) 0%, transparent 25%),
+        radial-gradient(circle at 85% 70%, rgba(0,255,200,0.04) 0%, transparent 30%);
+    pointer-events: none;
+}
+
+/* Encabezado */
+header {
+    background: linear-gradient(to bottom, #ff0044, #cc0022);
+    color: #fff;
+    padding: 4.5rem 1rem 3rem;
+    text-align: center;
+    text-shadow: 3px 3px 0 #000, -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 12px solid #000;
+}
+
+header h1 {
+    font-family: 'Bangers', cursive;
+    font-size: 5.8rem;
+    margin: 0;
+    letter-spacing: 5px;
+}
+
+header::before {
+    content: "KINGDOM";
+    position: absolute;
+    top: -18%;
+    left: -30%;
+    font-family: 'Bangers', cursive;
+    font-size: 16rem;
+    color: rgba(255,255,255,0.06);
+    transform: rotate(-14deg);
+    pointer-events: none;
+}
+
+/* Contenedor principal */
+main {
+    max-width: 940px;
+    margin: 40px auto;
+    padding: 35px;
+    background: rgba(18, 14, 38, 0.93);
+    border: 5px solid #ffdd00;
+    border-radius: 18px;
+    box-shadow: 0 0 40px rgba(255,100,0,0.5), inset 0 0 20px rgba(0,255,220,0.1);
+    position: relative;
+    z-index: 1;
+}
+
+/* Títulos */
+h1, h2, h3 {
+    font-family: 'Bangers', cursive;
+    color: #ffea00;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 4px 4px 0 #ff0044, -3px -3px 0 #00ffcc;
+    margin: 1.5em 0 0.8em;
+}
+
+h2 {
+    font-size: 4rem;
+    position: relative;
+    display: inline-block;
+}
+
+h2::after {
+    content: "";
+    position: absolute;
+    bottom: -12px;
+    left: 0;
+    width: 100%;
+    height: 9px;
+    background: linear-gradient(to right, #ff0044, #00ffcc, #ffea00);
+    border-radius: 5px;
+}
+
+/* Caja de info */
+.info-box {
+    background: linear-gradient(145deg, #220044, #440088);
+    padding: 26px;
+    border: 6px double #ffdd00;
+    border-radius: 20px;
+    margin: 35px 0;
+    box-shadow: 0 0 35px rgba(255,220,0,0.55);
+    position: relative;
+    font-size: 1.18rem;
+}
+
+.info-box::before {
+    content: "REAL TALK";
+    position: absolute;
+    top: -22px;
+    left: 30px;
+    background: #ff0044;
+    color: white;
+    padding: 9px 20px;
+    border-radius: 50px;
+    font-family: 'Bangers', cursive;
+    font-size: 1.5rem;
+    box-shadow: 0 6px 0 #aa0022;
+}
+
+/* Listas */
+ul {
+    padding-left: 0;
+    list-style: none;
+}
+
+ul li {
+    position: relative;
+    padding-left: 45px;
+    margin: 16px 0;
+    font-size: 1.18rem;
+}
+
+ul li::before {
+    content: "→";
+    position: absolute;
+    left: 8px;
+    color: #00ffcc;
+    font-size: 2rem;
+}
+
+/* Texto general */
+p {
+    font-size: 1.15rem;
+    margin: 1.2em 0;
+}
+
+strong {
+    color: #ffea00;
+}
+
+em {
+    color: #00ffff;
+    font-style: italic;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    font-size: 1.15rem;
+    margin: 70px 0 40px;
+    color: #aaaacc;
+    padding: 35px 0;
+    border-top: 5px dashed #555577;
+    background: rgba(0,0,0,0.5);
+}
+
+footer::before {
+    content: "KEEP IT REAL • VILLA NUEVA • 2026";
+    display: block;
+    font-family: 'Bangers', cursive;
+    font-size: 1.6rem;
+    color: #ffdd00;
+    margin-bottom: 12px;
+}
+
+/* Botón Volver - estilo rap / bling / mixtape button */
+.boton-volver {
+    display: inline-block;
+    padding: 18px 40px;                  /* más grande y llamativo */
+    margin: 25px 0 40px;                 /* espacio arriba y abajo para que respire */
+    background: linear-gradient(145deg, #1c1c1c, #0f0f0f);  /* negro mate con profundidad */
+    color: #ffff00;                      /* oro rapero puro */
+    text-decoration: none;
+    font-family: 'Bangers', cursive;     /* fuente graffiti / mixtape */
+    font-size: 1.8rem;                   /* grande y bold */
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border: 5px solid #ffff00;           /* borde oro grueso */
+    border-radius: 15px;                 /* esquinas no muy redondas, vibe sticker */
+    box-shadow: 
+        0 0 25px rgba(255, 255, 0, 0.6), /* glow oro neón */
+        inset 0 0 15px rgba(255, 215, 0, 0.3), /* luz interna bling */
+        8px 8px 0 #c3005e,               /* sombra offset rosa neón rap */
+        -4px -4px 0 #00ffea;             /* sombra cian para contraste callejero */
+    text-shadow: 3px 3px 0 #000, 0 0 10px #ffff00; /* sombra negra + glow */
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    z-index: 2;
+}
+
+/* Efecto hover - como si "subiera el volumen" */
+.boton-volver:hover {
+    transform: translateY(-6px) scale(1.08); /* levanta y agranda un poco */
+    background: linear-gradient(145deg, #c3005e, #4a0030); /* cambia a rosa neón rap */
+    color: #00ffea;                      /* texto pasa a cian spray */
+    border-color: #00ffea;
+    box-shadow: 
+        0 0 40px rgba(0, 255, 234, 0.8),
+        inset 0 0 20px rgba(0, 255, 234, 0.4),
+        12px 12px 0 #ffff00,
+        -6px -6px 0 #c3005e;
+    text-shadow: 4px 4px 0 #000, 0 0 15px #00ffea;
+}
+
+/* Efecto active (cuando lo presionas) - como un beat drop */
+.boton-volver:active {
+    transform: translateY(-2px) scale(0.98);
+    box-shadow: 0 0 30px rgba(255,255,0,0.7);
+}
+
+/* Flecha ← más estilizada (opcional, pero queda brutal) */
+.boton-volver::before {
+    content: "← ";
+    font-size: 2.2rem;
+    margin-right: 8px;
+    color: #ffff00;
+    text-shadow: 2px 2px 0 #c3005e;
+}
+
+/* Texto "Volver al Menú" con un toque extra */
+.boton-volver span {  /* si quieres envolver el texto en <span> en HTML */
+    position: relative;
+}
+
+.boton-volver span::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 0;
+    height: 4px;
+    background: #00ffea;
+    transition: width 0.4s ease;
+}
+
+.boton-volver:hover span::after {
+    width: 100%;
+}
